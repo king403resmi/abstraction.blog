@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: http://king403.abstraction.blog/sitemap.xml
